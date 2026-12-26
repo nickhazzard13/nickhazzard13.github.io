@@ -1,64 +1,228 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Nicholas Hazzard — Portfolio</title>
-  <meta name="description" content="Quantitatively focused individual skilled in data analysis, communication, and programming. Passionate about leveraging problem solving ability and a strong technical background in data-driven environments." />
-  <meta property="og:title" content="Nicholas Hazzard — Portfolio" />
-  <meta property="og:description" content="Mathematics | Cal Poly — projects in data, ML, and quant." />
-  <meta property="og:type" content="website" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nicholas Hazzard | Portfolio</title>
+  <meta name="description" content="Mathematics student at Cal Poly graduating May 2027, looking for data analyst, business intelligence analyst and data scientist roles.">
+  <meta property="og:title" content="Nicholas Hazzard | Portfolio">
+  <meta property="og:description" content="Mathematics student at Cal Poly graduating May 2027, looking for data analyst, business intelligence analyst and data scientist roles.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nickhazzard13.github.io/">
+  <meta property="og:image" content="https://nickhazzard13.github.io/assets/img/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%233527c4'/><rect x='14' y='34' width='9' height='16' rx='2' fill='white'/><rect x='27.5' y='24' width='9' height='26' rx='2' fill='white'/><rect x='41' y='14' width='9' height='36' rx='2' fill='white'/></svg>">
+  <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body class="light">
+<body>
+<div class="page">
   <header class="site-header">
-    <a class="logo" href="index.html" aria-label="Go to home">NH</a>
-    <nav class="nav" aria-label="Primary">
-      <a href="index.html" data-nav>About</a>
-      <a href="projects.html" data-nav>Projects</a>
-      <a href="resume.html" data-nav>Resume</a>
-      <a href="contact.html" data-nav>Contact</a>
-      <button id="themeToggle" class="btn small" aria-label="Toggle theme">🌓</button>
+    <div class="intro">
+      <div>
+        <h1 class="name">Hi, I'm Nicholas Hazzard.</h1>
+        <p class="subtitle">Mathematics student at Cal Poly, graduating May 2027</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="resume.html">Resume</a>
+        <a class="btn solid" href="mailto:nicholashazzard13@gmail.com">Email me</a>
+      </div>
+    </div>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#work">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#music">Music</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <main id="top">
-    <section class="hero container">
-      <div class="hero-text">
-        <h1>Hi, I'm <span class="accent">Nicholas Hazzard</span>.</h1>
-        <p class="tagline">Mathematics B.S. | Senior @ Cal Poly</p>
-        <p class="bio"></p>
-        <div class="cta">
-          <a class="btn active" href="index.html" aria-current="page">About</a>
-          <a class="btn ghost" href="projects.html">Projects</a>
-          <a class="btn ghost" href="resume.html">Resume</a>
-          <a class="btn ghost" href="contact.html">Contact</a>
-          <a class="btn ghost" href="https://www.linkedin.com/in/nicholas-hazzard-a54657351/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn ghost" href="https://github.com/nickhazzard13" target="_blank" rel="noopener">GitHub</a>
+  <main>
+  <div class="top">
+    <section class="card about" id="about">
+      <img src="assets/img/portrait.jpg" width="900" height="1200" alt="Portrait of Nicholas Hazzard">
+      <div>
+        <h2 class="big">About me</h2>
+        <p>I'm a senior studying Mathematics at Cal Poly SLO, graduating in May 2027. Through studying advanced mathematical topics and writing rigorous proofs, I've built excellent problem-solving skills and a disciplined end-to-end approach to finding solutions. My experience working for Sentry.io, the Cal Poly Baseball team, and on personal projects, has prepared me for roles in Data Analytics and Data Science where I can work at the intersection of mathematics, statistics, and programming. I am deeply engaged by projects where quantitative methods and the application of SQL, Python, and artificial intelligence meet real-world decision making. When I'm not crunching numbers or engineering analytics, you can find me recording vocals and producing beats for an upcoming release on my Spotify page, or coaching 8th grade basketball.</p>
+      </div>
+    </section>
+    <section class="roles">
+      <h2>Roles I'm looking for</h2>
+      <ul>
+        <li>Data analyst</li>
+        <li>Business intelligence analyst</li>
+        <li>Data scientist</li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="metrics" aria-label="Key numbers">
+    <a class="card tile" href="#sentry">
+      <span class="tile-value">$68,000</span>
+      <span class="tile-text">cut from annual Looker spend</span>
+      <span class="tile-source">at Sentry</span>
+    </a>
+    <a class="card tile" href="#sentry">
+      <span class="tile-value">2M+</span>
+      <span class="tile-text">customers represented in the engagement dashboards I built</span>
+      <span class="tile-source">at Sentry</span>
+    </a>
+    <a class="card tile" href="#sentry">
+      <span class="tile-value">450+</span>
+      <span class="tile-text">stakeholders getting more accurate answers from Hex</span>
+      <span class="tile-source">at Sentry</span>
+    </a>
+    <a class="card tile" href="#baseball">
+      <span class="tile-value">3+ years</span>
+      <span class="tile-text">of Division I pitch data modeled</span>
+      <span class="tile-source">at Cal Poly Baseball</span>
+    </a>
+    <a class="card tile" href="#education">
+      <span class="tile-value">3.83</span>
+      <span class="tile-text">GPA in Mathematics</span>
+      <span class="tile-source">at Cal Poly</span>
+    </a>
+    <a class="card tile" href="#music">
+      <span class="tile-value">650</span>
+      <span class="tile-text">monthly listeners, my all-time high</span>
+      <span class="tile-source">on Spotify</span>
+    </a>
+  </section>
+
+  <!-- Without JavaScript both panels below stay visible and these tiles are plain links. -->
+  <div class="paths">
+    <a class="card tile path" href="#work">
+      <span class="tile-value">Experience</span>
+      <span class="tile-text">Where I've worked and what I did there</span>
+      <span class="tile-cta">Click to learn more</span>
+    </a>
+    <a class="card tile path" href="#projects">
+      <span class="tile-value">Projects</span>
+      <span class="tile-text">What I've built, with live apps and code</span>
+      <span class="tile-cta">Click to learn more</span>
+    </a>
+  </div>
+
+  <section class="card panel" id="work">
+    <h2>Experience</h2>
+      <article class="job" id="sentry">
+        <div class="job-head">
+          <h3>Sentry</h3>
+          <p class="muted">Business intelligence analyst intern<br>Summer 2026</p>
         </div>
-      </div>
-      <div class="hero-photo">
-        <img src="assets/profile.jpg" alt="Portrait of Nicholas Hazzard" onerror="this.style.display='none'"/>
-      </div>
-    </section>
+        <ul>
+          <li>Cut annual Looker spend by $68,000 by moving derived tables to Dataform, loading them incrementally and retiring unused datasets.</li>
+          <li>Built BigQuery views and Looker dashboards that track customer engagement and MCP usage across 2M+ customers.</li>
+          <li>Set up evals and context guides in Hex so 450+ stakeholders get more accurate answers about product usage.</li>
+          <li>Created a Slack bot that uses an LLM to write a weekly data quality report and propose fixes.</li>
+        </ul>
+      </article>
+      <article class="job" id="baseball">
+        <div class="job-head">
+          <h3>Cal Poly Baseball</h3>
+          <p class="muted">Quantitative analyst<br>2025 to present</p>
+        </div>
+        <ul>
+          <li>Trained an XGBoost model on 3+ years of Division I data to predict swing-and-miss probability for each pitch.</li>
+          <li>Found the best pitch sequences for specific counts and shared them with the coaching staff.</li>
+          <li>Supported the 2026 team in the deepest NCAA postseason run in program history.</li>
+        </ul>
+      </article>
+      <article class="job" id="elevate">
+        <div class="job-head">
+          <h3>San Diego Elevate Baseball Club</h3>
+          <p class="muted">Analyst and coach<br>2023 to 2024</p>
+        </div>
+        <ul>
+          <li>Analyzed performance data on 100+ athletes to build data-driven lineups, and ran training for 6 club teams.</li>
+        </ul>
+      </article>
+    <a class="btn wide" href="#projects">Click to see my projects</a>
+  </section>
 
-    <section id="about" class="container">
-      <h2>About</h2>
-      <p>I'm a senior studying Mathematics at Cal Poly SLO. Through studying advanced mathematical topics and writing rigorous proofs, I've built excellent problem-solving skills and a disciplined end-to-end approach to finding solutions. My experience working for Sentry.io, the Cal Poly Baseball team, and on personal projects, has prepared me for roles in Data Analytics and Data Science where I can work at the intersection of mathematics, statistics, and programming. I am deeply engaged by projects where quantitative methods meet real-world decision making.</p>
-    </section>
-    <!-- Experience, Education, Skills removed per request -->
-  </main>
-
-  <footer class="site-footer">
-    <span>© <span id="year"></span> Nicholas Hazzard</span>
-    <div class="social">
-      <a href="mailto:nicholashazzard13@gmail.com">Email</a>
-      <a href="https://github.com/nickhazzard13" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/nicholas-hazzard-a54657351/" target="_blank" rel="noopener">LinkedIn</a>
+  <section class="panel" id="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <article class="card project">
+        <img src="assets/img/baseball-dashboard.jpg" width="1400" height="732" alt="Baseball dashboard with a batting spray chart" loading="lazy">
+        <div class="project-body">
+          <h3>Cal Poly Baseball Dashboard</h3>
+          <p>Gives coaches one place to evaluate hitters and pitchers, with spray charts, location heat maps, pitch movement and a custom score for pitch location.</p>
+          <p class="muted small">Python, Streamlit, Pandas, Supabase</p>
+          <p class="links"><a href="https://calpolybaseball-dataviz.streamlit.app/" target="_blank" rel="noopener" aria-label="Open the live app: Cal Poly Baseball Dashboard">Open the live app</a></p>
+        </div>
+      </article>
+      <article class="card project">
+        <img src="assets/img/trading-agent.jpg" width="1400" height="698" alt="Line chart comparing trading agent performance" loading="lazy">
+        <div class="project-body">
+          <h3>Algorithmic Trading Agent</h3>
+          <p>Four moving-average agents feed a meta-agent that adapts to market regimes. In a six-month backtest on 11 assets, 82% had positive annual returns.</p>
+          <p class="muted small">Python, Pandas, NumPy, Matplotlib, Jupyter, yfinance</p>
+          <p class="links"><a href="https://github.com/nickhazzard13/swarm_trading" target="_blank" rel="noopener" aria-label="View code: Algorithmic Trading Agent">View code</a></p>
+        </div>
+      </article>
+      <article class="card project">
+        <img src="assets/img/touchdown-regression.jpg" width="1400" height="897" alt="Scatterplot of expected against actual fantasy points for running backs" loading="lazy">
+        <div class="project-body">
+          <h3>Fantasy Football Touchdown Regression</h3>
+          <p>Finds NFL players whose touchdowns outran their workload. A linear regression sets expected points, and a Tableau dashboard shows the gap.</p>
+          <p class="muted small">Python, Pandas, Scikit-learn, Matplotlib, Tableau</p>
+          <p class="links"><a href="https://public.tableau.com/views/2024fantasybook-final/OFFICIALFINAL?:language=en-US&amp;publish=yes&amp;:sid=&amp;:redirect=auth&amp;:display_count=n&amp;:origin=viz_share_link" target="_blank" rel="noopener" aria-label="Open the dashboard: Fantasy Football Touchdown Regression">Open the dashboard</a> <a href="https://github.com/nickhazzard13/2024_NFL_TD_Regression" target="_blank" rel="noopener" aria-label="View code: Fantasy Football Touchdown Regression">View code</a></p>
+        </div>
+      </article>
+      <article class="card project">
+        <img src="assets/img/fantasyline.jpg" width="1024" height="640" alt="FantasyLine logo" loading="lazy">
+        <div class="project-body">
+          <h3>FantasyLine</h3>
+          <p>Turns 500+ weekly sportsbook props into PPR projections for 200+ NFL players by converting odds to implied probabilities.</p>
+          <p class="muted small">Python, Pandas, Selenium, Streamlit</p>
+          <p class="links"><a href="https://fantasyline.streamlit.app/" target="_blank" rel="noopener" aria-label="Open the live app: FantasyLine">Open the live app</a> <a href="https://github.com/nickhazzard13/FL" target="_blank" rel="noopener" aria-label="View code: FantasyLine">View code</a></p>
+        </div>
+      </article>
     </div>
-  </footer>
+    <a class="btn wide" href="#work">Click to see my experience</a>
+  </section>
 
-  <script src="script.js"></script>
+  <div class="details">
+    <section class="card" id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+          <div><dt>Languages</dt><dd>Python, SQL</dd></div>
+          <div><dt>Dashboards and analysis</dt><dd>Looker, Tableau, Hex</dd></div>
+          <div><dt>Data warehouse</dt><dd>Google BigQuery, Dataform</dd></div>
+          <div><dt>Development</dt><dd>GitHub, VSCode, OpenRouter MCP</dd></div>
+      </dl>
+    </section>
+    <div class="stack">
+      <section class="card" id="education">
+        <h2>Education</h2>
+        <p class="lead">B.S. in Mathematics, 3.83 GPA</p>
+        <p class="muted">California Polytechnic State University, San Luis Obispo<br>Graduating May 2027</p>
+      </section>
+      <section class="card" id="music">
+        <h2>Music</h2>
+        <p>I record and produce house music. My Spotify page has grown to an all-time high of 650 monthly listeners.</p>
+      </section>
+    </div>
+  </div>
+
+  <section class="card contact" id="contact">
+    <div>
+      <h2 class="big">Contact</h2>
+      <h3>I'd love to hear from you</h3>
+      <p>Tell me about your team, a role you're filling, or a problem you're working on.</p>
+    </div>
+    <dl>
+      <div><dt>Email</dt><dd><a href="mailto:nicholashazzard13@gmail.com">nicholashazzard13@gmail.com</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/nicholas-hazzard/" target="_blank" rel="noopener">linkedin.com/in/nicholas-hazzard</a></dd></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/nickhazzard13" target="_blank" rel="noopener">github.com/nickhazzard13</a></dd></div>
+      <div><dt>Resume</dt><dd><a href="resume.html">View my resume</a></dd></div>
+    </dl>
+  </section>
+  </main>
+</div>
+<script src="script.js"></script>
 </body>
 </html>
