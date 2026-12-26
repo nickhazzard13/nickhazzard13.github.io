@@ -1,41 +1,44 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Resume — Nicholas Hazzard</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
-  <link rel="stylesheet" href="styles.css" />
-  <style> .pdf-frame{width:100%;height:80vh;border:1px solid var(--border);border-radius:12px} </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume | Nicholas Hazzard</title>
+  <meta name="description" content="Resume of Nicholas Hazzard, Mathematics student at Cal Poly.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%233527c4'/><rect x='14' y='34' width='9' height='16' rx='2' fill='white'/><rect x='27.5' y='24' width='9' height='26' rx='2' fill='white'/><rect x='41' y='14' width='9' height='36' rx='2' fill='white'/></svg>">
+  <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body class="light">
+<body>
+<div class="page">
   <header class="site-header">
-    <a class="logo" href="index.html">NH</a>
-    <nav class="nav">
-      <a href="index.html" data-nav>About</a>
-      <a href="projects.html" data-nav>Projects</a>
-      <a href="resume.html" data-nav>Resume</a>
-      <a href="contact.html" data-nav>Contact</a>
-      <button id="themeToggle" class="btn small" aria-label="Toggle theme">🌓</button>
+    <div class="intro">
+      <div>
+        <p class="name">Hi, I'm Nicholas Hazzard.</p>
+        <p class="subtitle">Mathematics student at Cal Poly, graduating May 2027</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="resume.pdf" download>Download PDF</a>
+        <a class="btn solid" href="mailto:nicholashazzard13@gmail.com">Email me</a>
+      </div>
+    </div>
+    <nav class="tabs" aria-label="Sections">
+      <a href="index.html#about">About</a>
+      <a href="index.html#work">Experience</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#education">Education</a>
+      <a href="index.html#music">Music</a>
+      <a href="index.html#contact">Contact</a>
     </nav>
   </header>
-
-  <main class="container">
-    <h1>Resume</h1>
-    <p class="muted">If the viewer doesn’t load, use the download link below.</p>
-    <iframe class="pdf-frame" src="resume.pdf"></iframe>
-    <p style="margin-top:12px"><a class="btn" href="resume.pdf" download>Download PDF</a></p>
+  <main>
+    <section class="card">
+      <h1 class="big">Resume</h1>
+      <p class="resume-note"><a href="resume.pdf" target="_blank" rel="noopener">Open the PDF in a new tab</a> if it doesn't show below.</p>
+      <iframe class="resume-frame" src="resume.pdf" title="Nicholas Hazzard's resume"></iframe>
+    </section>
   </main>
-
-  <footer class="site-footer">
-    <span>© <span id="year"></span> Nicholas Hazzard</span>
-    <div class="social">
-      <a href="mailto:nicholashazzard13@gmail.com">Email</a>
-      <a href="https://github.com/nickhazzard13" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/nicholas-hazzard-a54657351/" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+</div>
 </body>
 </html>
